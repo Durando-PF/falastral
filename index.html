@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Falastral · a space adventure in Portuguese</title>
+<meta name="description" content="Falastral is a space adventure for your phone: command a small ship, keep your crew alive, and learn Portuguese along the way. Coming to Kickstarter.">
+<meta property="og:title" content="Falastral">
+<meta property="og:description" content="A space adventure for your phone. Command a ship, keep your crew alive, learn Portuguese along the way.">
+<meta property="og:image" content="https://falastral.com/share.png">
+<meta property="og:url" content="https://falastral.com/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<style>
+  :root { --bg:#0e081e; --card:#1a1035; --text:#ece8ff; --muted:#b3a9d9; --accent:#ffc857; }
+  * { box-sizing:border-box; }
+  html,body { margin:0; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color:var(--text); line-height:1.6; min-height:100vh;
+    background: radial-gradient(ellipse at 50% -10%, #3a1f6e 0%, var(--bg) 60%) fixed, var(--bg);
+  }
+  body::before { /* starfield */
+    content:""; position:fixed; inset:0; pointer-events:none; opacity:.55;
+    background-image:
+      radial-gradient(1px 1px at 12% 20%, #fff 50%, transparent 51%),
+      radial-gradient(1px 1px at 70% 12%, #fff 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 85% 60%, #fff 50%, transparent 51%),
+      radial-gradient(1px 1px at 30% 75%, #fff 50%, transparent 51%),
+      radial-gradient(1px 1px at 55% 45%, #fff 50%, transparent 51%),
+      radial-gradient(1.5px 1.5px at 20% 90%, #fff 50%, transparent 51%),
+      radial-gradient(1px 1px at 92% 30%, #fff 50%, transparent 51%);
+  }
+  main { position:relative; max-width:720px; margin:0 auto; padding:24px 20px 48px; text-align:center; }
+  .lang { text-align:right; font-size:.9rem; }
+  .lang button { background:none; border:1px solid #4b3a80; color:var(--muted); border-radius:999px; padding:4px 12px; cursor:pointer; font:inherit; }
+  .lang button[aria-pressed="true"] { color:var(--text); border-color:var(--accent); }
+  .logo { width:min(100%,560px); height:auto; margin:12px auto 0; display:block; }
+  h1 { font-size:1.6rem; margin:8px 0 4px; font-weight:700; }
+  .tag { color:var(--muted); margin:0 0 28px; font-size:1.1rem; }
+  .card { background:var(--card); border:1px solid #2e2156; border-radius:16px; padding:20px 22px; margin:16px 0; text-align:left; }
+  .card h2 { font-size:1.1rem; margin:0 0 8px; color:var(--accent); }
+  .card ul { margin:0; padding-left:20px; }
+  .soon { display:inline-block; background:var(--accent); color:#1a1035; font-weight:700; padding:10px 20px; border-radius:999px; margin:8px 0 4px; }
+  .social { display:flex; flex-wrap:wrap; gap:10px; justify-content:center; margin-top:14px; }
+  .social a { color:var(--text); text-decoration:none; border:1px solid #4b3a80; border-radius:999px; padding:6px 14px; }
+  .social a:hover { border-color:var(--accent); }
+  footer { color:var(--muted); font-size:.85rem; margin-top:32px; }
+  [data-lang] { display:none; }
+  html[lang="en"] [data-lang="en"], html[lang="pt-BR"] [data-lang="pt"] { display:revert; }
+</style>
+</head>
+<body>
+<main>
+  <div class="lang">
+    <button type="button" id="btn-en" aria-pressed="true">English</button>
+    <button type="button" id="btn-pt" aria-pressed="false">Português</button>
+  </div>
+
+  <img class="logo" src="logo.png" alt="Falastral" width="720" height="372">
+
+  <h1 data-lang="en">A space adventure in Portuguese</h1>
+  <h1 data-lang="pt">Uma aventura espacial em português</h1>
+  <p class="tag" data-lang="en">Command a small ship. Keep your crew alive. Learn Portuguese along the way.</p>
+  <p class="tag" data-lang="pt">Comande uma pequena nave. Mantenha sua tripulação viva. Aprenda português pelo caminho.</p>
+
+  <div class="card">
+    <h2 data-lang="en">The game</h2>
+    <h2 data-lang="pt">O jogo</h2>
+    <ul data-lang="en">
+      <li>Chart a course across a sector of stars, one jump at a time.</li>
+      <li>Fight rival ships and pirates: route power, fire weapons, raise shields.</li>
+      <li>Put out fires, patch hull breaches and heal your crew mid-battle.</li>
+      <li>Talk your way through stations and strangers in Brazilian Portuguese.</li>
+      <li>Made for your phone.</li>
+    </ul>
+    <ul data-lang="pt">
+      <li>Trace uma rota por um setor de estrelas, um salto de cada vez.</li>
+      <li>Enfrente naves rivais e piratas: distribua energia, dispare armas, erga escudos.</li>
+      <li>Apague incêndios, conserte rombos no casco e cure sua tripulação no meio da batalha.</li>
+      <li>Converse com estações e desconhecidos em português do Brasil.</li>
+      <li>Feito para o seu celular.</li>
+    </ul>
+  </div>
+
+  <div class="card" style="text-align:center">
+    <span class="soon" data-lang="en">Coming to Kickstarter</span>
+    <span class="soon" data-lang="pt">Em breve no Kickstarter</span>
+    <p data-lang="en">Devlogs, playtests and the campaign launch are on the way.</p>
+    <p data-lang="pt">Diários de desenvolvimento, testes e o lançamento da campanha vêm aí.</p>
+  </div>
+
+  <footer>© 2026 Falastral</footer>
+</main>
+<script>
+  (function () {
+    var root = document.documentElement;
+    function set(lang) {
+      root.lang = lang;
+      document.getElementById('btn-en').setAttribute('aria-pressed', lang === 'en');
+      document.getElementById('btn-pt').setAttribute('aria-pressed', lang === 'pt-BR');
+      try { localStorage.setItem('falastral-lang', lang); } catch (e) {}
+    }
+    var saved = null; try { saved = localStorage.getItem('falastral-lang'); } catch (e) {}
+    set(saved || ((navigator.language || '').toLowerCase().indexOf('pt') === 0 ? 'pt-BR' : 'en'));
+    document.getElementById('btn-en').onclick = function () { set('en'); };
+    document.getElementById('btn-pt').onclick = function () { set('pt-BR'); };
+  })();
+</script>
+</body>
+</html>
